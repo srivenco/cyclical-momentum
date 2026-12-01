@@ -1,24 +1,68 @@
 [
   {
-    "ticker": "DABUR.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "FMCG",
-    "vol_ratio": 1.69,
-    "threshold": 2.0,
-    "pct_to_trigger": 84.3,
-    "prior_20d_return": 19.89,
-    "price": 426.8,
-    "date": "2026-11-25"
-  },
-  {
     "ticker": "IEX.NS",
     "book": "F3B_RATEHIKE",
     "sector": "ENERGY",
-    "vol_ratio": 1.56,
+    "vol_ratio": 1.5,
     "threshold": 2.0,
-    "pct_to_trigger": 78.2,
-    "prior_20d_return": 6.22,
-    "price": 109.94,
-    "date": "2026-11-25"
+    "pct_to_trigger": 75.1,
+    "prior_20d_return": 9.69,
+    "price": 110.68,
+    "date": "2026-12-01"
+  },
+  {
+    "ticker": "POWERGRID.NS",
+    "book": "F3B_RATEHIKE",
+    "sector": "ENERGY",
+    "vol_ratio": 1.33,
+    "threshold": 2.0,
+    "pct_to_trigger": 66.7,
+    "prior_20d_return": 3.66,
+    "price": 271.55,
+    "date": "2026-12-01"
+  },
+  {
+    "ticker": "BIKAJI.NS",
+    "book": "F3B_RATEHIKE",
+    "sector": "FMCG",
+    "vol_ratio": 1.25,
+    "threshold": 2.0,
+    "pct_to_trigger": 62.5,
+    "prior_20d_return": 15.82,
+    "price": 522.75,
+    "date": "2026-12-01"
+  },
+  {
+    "ticker": "TATACONSUM.NS",
+    "book": "F3B_RATEHIKE",
+    "sector": "FMCG",
+    "vol_ratio": 1.25,
+    "threshold": 2.0,
+    "pct_to_trigger": 62.4,
+    "prior_20d_return": 10.48,
+    "price": 1133.4,
+    "date": "2026-12-01"
+  },
+  {
+    "ticker": "GAIL.NS",
+    "book": "F3B_RATEHIKE",
+    "sector": "ENERGY",
+    "vol_ratio": 1.25,
+    "threshold": 2.0,
+    "pct_to_trigger": 62.3,
+    "prior_20d_return": 13.7,
+    "price": 190.92,
+    "date": "2026-12-01"
+  },
+  {
+    "ticker": "NTPC.NS",
+    "book": "F3B_RATEHIKE",
+    "sector": "ENERGY",
+    "vol_ratio": 1.21,
+    "threshold": 2.0,
+    "pct_to_trigger": 60.4,
+    "prior_20d_return": 4.5,
+    "price": 327.35,
+    "date": "2026-12-01"
   }
 ]

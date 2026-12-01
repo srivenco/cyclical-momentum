@@ -462,5 +462,21 @@
     "signal_strength": "STRONG",
     "circuit_breaker": true,
     "cap_type": "mid_small"
+  },
+  {
+    "ticker": "DABUR.NS",
+    "date": "2026-12-01",
+    "book": "F3B_RATEHIKE",
+    "sector": "FMCG",
+    "entry_price": 417.5,
+    "initial_stop": 401.41,
+    "target_price": 449.68,
+    "stop_pct": -3.85,
+    "vol_ratio": 2.08,
+    "prior_20d_return": 15.26,
+    "regime": "RATE_HIKE",
+    "signal_strength": "NORMAL",
+    "circuit_breaker": false,
+    "cap_type": "mid_small"
   }
 ]

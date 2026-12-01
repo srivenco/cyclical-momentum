@@ -1,10 +1,27 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-12-01",
   "active_books": [
     "F3B_RATEHIKE"
   ],
   "total_checked": 20,
-  "signal_count": 0,
-  "signals": [],
-  "generated_at": "2026-11-25T09:31:11.792750Z"
+  "signal_count": 1,
+  "signals": [
+    {
+      "ticker": "DABUR.NS",
+      "date": "2026-12-01",
+      "book": "F3B_RATEHIKE",
+      "sector": "FMCG",
+      "entry_price": 417.5,
+      "initial_stop": 401.41,
+      "target_price": 449.68,
+      "stop_pct": -3.85,
+      "vol_ratio": 2.08,
+      "prior_20d_return": 15.26,
+      "regime": "RATE_HIKE",
+      "signal_strength": "NORMAL",
+      "circuit_breaker": false,
+      "cap_type": "mid_small"
+    }
+  ],
+  "generated_at": "2026-12-01T16:59:54.068391Z"
 }
