@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "nifty_vs_200ma": 7.86,
   "nifty_regime": "BULL",
   "nifty_strength": "STRONG_BULL",
   "crude_trend": "DOWN",
   "copper_trend": "DOWN",
-  "us10y_63d_change": 0.258,
+  "us10y_63d_change": 0.314,
   "rate_regime": "HIKE",
   "rate_strength": "MILD_HIKE",
   "commodity_bull": false,
@@ -19,8 +19,8 @@
   ],
   "nifty_price": 25893.25,
   "nifty_ma200": 24006.44,
-  "crude_price": 86.55,
-  "copper_price": 5.6,
-  "us10y": 5.054,
-  "updated_at": "2026-12-01T16:59:50.357759Z"
+  "crude_price": 87.44,
+  "copper_price": 5.66,
+  "us10y": 5.076,
+  "updated_at": "2026-12-02T22:22:50.684590Z"
 }
