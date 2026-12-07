@@ -1,68 +1,24 @@
 [
   {
-    "ticker": "TATAPOWER.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "ENERGY",
-    "vol_ratio": 1.67,
-    "threshold": 2.0,
-    "pct_to_trigger": 83.7,
-    "prior_20d_return": NaN,
-    "price": NaN,
-    "date": "2026-12-04"
-  },
-  {
-    "ticker": "CESC.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "ENERGY",
-    "vol_ratio": 1.37,
-    "threshold": 2.0,
-    "pct_to_trigger": 68.7,
-    "prior_20d_return": NaN,
-    "price": NaN,
-    "date": "2026-12-04"
-  },
-  {
-    "ticker": "POWERGRID.NS",
+    "ticker": "GAIL.NS",
     "book": "F3B_RATEHIKE",
     "sector": "ENERGY",
     "vol_ratio": 1.35,
     "threshold": 2.0,
-    "pct_to_trigger": 67.5,
-    "prior_20d_return": NaN,
-    "price": NaN,
-    "date": "2026-12-04"
-  },
-  {
-    "ticker": "GAIL.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "ENERGY",
-    "vol_ratio": 1.28,
-    "threshold": 2.0,
-    "pct_to_trigger": 64.0,
-    "prior_20d_return": NaN,
-    "price": NaN,
-    "date": "2026-12-04"
+    "pct_to_trigger": 67.4,
+    "prior_20d_return": 5.44,
+    "price": 196.1,
+    "date": "2026-12-07"
   },
   {
     "ticker": "NTPC.NS",
     "book": "F3B_RATEHIKE",
     "sector": "ENERGY",
-    "vol_ratio": 1.26,
-    "threshold": 2.0,
-    "pct_to_trigger": 63.1,
-    "prior_20d_return": NaN,
-    "price": NaN,
-    "date": "2026-12-04"
-  },
-  {
-    "ticker": "TATACONSUM.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "FMCG",
     "vol_ratio": 1.24,
     "threshold": 2.0,
-    "pct_to_trigger": 61.8,
-    "prior_20d_return": NaN,
-    "price": NaN,
-    "date": "2026-12-04"
+    "pct_to_trigger": 62.0,
+    "prior_20d_return": 3.47,
+    "price": 324.6,
+    "date": "2026-12-07"
   }
 ]
