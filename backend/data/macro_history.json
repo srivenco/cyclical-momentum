@@ -6010,5 +6010,22 @@
     "us10y_63d_change": -0.156,
     "crude_price": 80.87,
     "copper_price": 5.54
+  },
+  {
+    "date": "2026-12-25",
+    "active_books": [
+      "F_RATECUT"
+    ],
+    "nifty_regime": "BULL",
+    "nifty_strength": "STRONG_BULL",
+    "rate_regime": "CUT",
+    "rate_strength": "MILD_CUT",
+    "commodity_bull": false,
+    "nifty_vs_200ma": 5.26,
+    "nifty_price": 25280.4,
+    "us10y": 5.028,
+    "us10y_63d_change": -0.212,
+    "crude_price": 80.93,
+    "copper_price": 5.45
   }
 ]

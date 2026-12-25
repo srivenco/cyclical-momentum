@@ -1,24 +1,13 @@
 [
   {
-    "ticker": "GAIL.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "ENERGY",
-    "vol_ratio": 1.35,
+    "ticker": "PHOENIXLTD.NS",
+    "book": "F_RATECUT",
+    "sector": "REALTY",
+    "vol_ratio": 1.31,
     "threshold": 2.0,
-    "pct_to_trigger": 67.4,
-    "prior_20d_return": 5.44,
-    "price": 196.1,
-    "date": "2026-12-07"
-  },
-  {
-    "ticker": "NTPC.NS",
-    "book": "F3B_RATEHIKE",
-    "sector": "ENERGY",
-    "vol_ratio": 1.24,
-    "threshold": 2.0,
-    "pct_to_trigger": 62.0,
-    "prior_20d_return": 3.47,
-    "price": 324.6,
-    "date": "2026-12-07"
+    "pct_to_trigger": 65.3,
+    "prior_20d_return": NaN,
+    "price": NaN,
+    "date": "2026-12-25"
   }
 ]
